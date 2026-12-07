@@ -1,0 +1,4 @@
+output/
+scripts/*.pdf
+.vercel
+__pycache__/
