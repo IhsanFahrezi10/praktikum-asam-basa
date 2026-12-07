@@ -1,8 +1,8 @@
-/**
- * Penerima hasil praktikum -> email dindadwiii.hsn@gmail.com
+﻿/**
+ * Penerima hasil praktikum -> email dindadwiii.4233131020@mhs.unimed.ac.id
  * Cara pasang: lihat PANDUAN_PEMASANGAN.md
  */
-const TO = 'dindadwiii.hsn@gmail.com';
+const TO = 'dindadwiii.4233131020@mhs.unimed.ac.id';
 const MAX_TEXT = 200000;            // batas total karakter jawaban
 const MAX_PDF_B64 = 11 * 1024 * 1024; // batas lampiran (base64)
 
@@ -49,3 +49,4 @@ function doPost(e) {
     return json_({ ok: false, error: String(err) });
   }
 }
+
